@@ -7,5 +7,5 @@ Business Logic
 * second item
 * third item
 * http://ia.bcmoorerankings.com/fb/2020/latest/
-* * team.csv
-* * score.csv
+  * team.csv
+  * score.csv
