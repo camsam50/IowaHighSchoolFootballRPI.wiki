@@ -2,7 +2,7 @@ Welcome to the IowaHighSchoolFootballRPI wiki!
 
 
 
-Business Logic
+Business Logic - https://www.iahsaa.org/2019-rpi-information/
 * first item
 * second item
 * third item
